@@ -20,3 +20,12 @@ def main():
 
 if __name__ == '__main__':
     main()
+    
+#"python manage.py runserver" no tocar porque explota el sistema
+
+#"cd frontend
+#npm run dev"  tocan esta vaina y se daña todo, PILAAAS 
+
+#from django.contrib.auth import get_user_model
+#Usuario = get_user_model()
+#list(Usuario.objects.values("id", "username", "email", "is_superuser"))
